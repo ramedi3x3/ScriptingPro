@@ -1,0 +1,77 @@
+{
+  "graphql_projects": [
+    {
+      "id": "gid://gitlab/Project/79481448",
+      "name": "juice-shop",
+      "fullPath": "vagile1001/juice-shop",
+      "visibility": "public",
+      "description": "OWASP Juice Shop: Probably the most modern and sophisticated insecure web application",
+      "webUrl": "https://gitlab.com/vagile1001/juice-shop"
+    },
+    {
+      "id": "gid://gitlab/Project/79481443",
+      "name": "Enc",
+      "fullPath": "SynceXxx/Enc",
+      "visibility": "public",
+      "description": null,
+      "webUrl": "https://gitlab.com/SynceXxx/Enc"
+    },
+    {
+      "id": "gid://gitlab/Project/79481439",
+      "name": "melbourne-seo-agency-2026-02-14-ezg45",
+      "fullPath": "ecomm14/melbourne-seo-agency-2026-02-14-ezg45",
+      "visibility": "public",
+      "description": "Landing page generated from form submission on 2026-02-14",
+      "webUrl": "https://gitlab.com/ecomm14/melbourne-seo-agency-2026-02-14-ezg45"
+    },
+    {
+      "id": "gid://gitlab/Project/79481425",
+      "name": "Monitor_With_Prom_and_Grafana",
+      "fullPath": "basicprojects156/monitor_with_prom_and_grafana",
+      "visibility": "public",
+      "description": null,
+      "webUrl": "https://gitlab.com/basicprojects156/monitor_with_prom_and_grafana"
+    },
+    {
+      "id": "gid://gitlab/Project/79481419",
+      "name": "SmartGame",
+      "fullPath": "Xenon54Xe/smartgame",
+      "visibility": "public",
+      "description": null,
+      "webUrl": "https://gitlab.com/Xenon54Xe/smartgame"
+    }
+  ],
+  "web_accessible": [
+    {
+      "id": "gid://gitlab/Project/79481448",
+      "name": "juice-shop",
+      "fullPath": "vagile1001/juice-shop",
+      "visibility": "public",
+      "description": "OWASP Juice Shop: Probably the most modern and sophisticated insecure web application",
+      "webUrl": "https://gitlab.com/vagile1001/juice-shop"
+    },
+    {
+      "id": "gid://gitlab/Project/79481443",
+      "name": "Enc",
+      "fullPath": "SynceXxx/Enc",
+      "visibility": "public",
+      "description": null,
+      "webUrl": "https://gitlab.com/SynceXxx/Enc"
+    },
+    {
+      "id": "gid://gitlab/Project/79481439",
+      "name": "melbourne-seo-agency-2026-02-14-ezg45",
+      "fullPath": "ecomm14/melbourne-seo-agency-2026-02-14-ezg45",
+      "visibility": "public",
+      "description": "Landing page generated from form submission on 2026-02-14",
+      "webUrl": "https://gitlab.com/ecomm14/melbourne-seo-agency-2026-02-14-ezg45"
+    }
+  ],
+  "web_forbidden": [],
+  "summary": {
+    "total_graphql": 5,
+    "web_accessible": 3,
+    "web_forbidden": 0,
+    "vulnerability": false
+  }
+}

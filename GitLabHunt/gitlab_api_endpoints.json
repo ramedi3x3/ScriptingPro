@@ -1,0 +1,24 @@
+{
+  "target": "gitlab.com",
+  "timestamp": "2026-02-12 16:14:37",
+  "findings_count": 3,
+  "findings": [
+    {
+      "endpoint": "/projects",
+      "status": 200,
+      "note": "Publicly accessible"
+    },
+    {
+      "endpoint": "/groups",
+      "status": 200,
+      "note": "Publicly accessible"
+    },
+    {
+      "endpoint": "/api/graphql",
+      "status": 200,
+      "finding": "GraphQL introspection enabled",
+      "severity": "MEDIUM",
+      "types_count": 3526
+    }
+  ]
+}

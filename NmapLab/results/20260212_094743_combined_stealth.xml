@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///C:/Program Files (x86)/Nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.95 scan initiated Thu Feb 12 09:48:23 2026 as: nmap -sS -Pn -D RND:3 -&#45;source-port 53 -f -&#45;data-length 25 -&#45;randomize-hosts -T2 -p 80,443,22,8080 -oX results\\20260212_094743_combined_stealth.xml -oN results\\20260212_094743_combined_stealth.txt 192.168.2.1 -->
+<nmaprun scanner="nmap" args="nmap -sS -Pn -D RND:3 -&#45;source-port 53 -f -&#45;data-length 25 -&#45;randomize-hosts -T2 -p 80,443,22,8080 -oX results\\20260212_094743_combined_stealth.xml -oN results\\20260212_094743_combined_stealth.txt 192.168.2.1" start="1770907703" startstr="Thu Feb 12 09:48:23 2026" version="7.95" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="4" services="22,80,443,8080"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.2.1" addrtype="ipv4"/>
+<address addr="8C:90:2D:88:3A:98" addrtype="mac"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1770907704" endtime="1770907707"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.2.1" addrtype="ipv4"/>
+<address addr="8C:90:2D:88:3A:98" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="22"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="ssh" method="table" conf="3"/></port>
+<port protocol="tcp" portid="80"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="http" method="table" conf="3"/></port>
+<port protocol="tcp" portid="443"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="https" method="table" conf="3"/></port>
+<port protocol="tcp" portid="8080"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http-proxy" method="table" conf="3"/></port>
+</ports>
+<times srtt="500" rttvar="4750" to="400000"/>
+</host>
+<runstats><finished time="1770907707" timestr="Thu Feb 12 09:48:27 2026" summary="Nmap done at Thu Feb 12 09:48:27 2026; 1 IP address (1 host up) scanned in 4.62 seconds" elapsed="4.62" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

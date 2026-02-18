@@ -1,0 +1,12 @@
+# Nmap 7.95 scan initiated Thu Feb 12 09:48:10 2026 as: nmap --source-port 88 -Pn -p 80,443,445,3389 -oX results\\20260212_094743_source_port_88.xml -oN results\\20260212_094743_source_port_88.txt 192.168.2.1
+Nmap scan report for 192.168.2.1
+Host is up (0.00082s latency).
+
+PORT     STATE  SERVICE
+80/tcp   open   http
+443/tcp  closed https
+445/tcp  closed microsoft-ds
+3389/tcp closed ms-wbt-server
+MAC Address: 8C:90:2D:88:3A:98 (Unknown)
+
+# Nmap done at Thu Feb 12 09:48:11 2026 -- 1 IP address (1 host up) scanned in 0.45 seconds

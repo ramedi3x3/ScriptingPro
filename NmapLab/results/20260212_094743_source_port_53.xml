@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///C:/Program Files (x86)/Nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.95 scan initiated Thu Feb 12 09:48:01 2026 as: nmap -&#45;source-port 53 -Pn -p 80,443,22,3306 -oX results\\20260212_094743_source_port_53.xml -oN results\\20260212_094743_source_port_53.txt 192.168.2.1 -->
+<nmaprun scanner="nmap" args="nmap -&#45;source-port 53 -Pn -p 80,443,22,3306 -oX results\\20260212_094743_source_port_53.xml -oN results\\20260212_094743_source_port_53.txt 192.168.2.1" start="1770907681" startstr="Thu Feb 12 09:48:01 2026" version="7.95" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="4" services="22,80,443,3306"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.2.1" addrtype="ipv4"/>
+<address addr="8C:90:2D:88:3A:98" addrtype="mac"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1770907688" endtime="1770907688"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.2.1" addrtype="ipv4"/>
+<address addr="8C:90:2D:88:3A:98" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="22"><state state="closed" reason="reset" reason_ttl="64"/><service name="ssh" method="table" conf="3"/></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" method="table" conf="3"/></port>
+<port protocol="tcp" portid="443"><state state="closed" reason="reset" reason_ttl="64"/><service name="https" method="table" conf="3"/></port>
+<port protocol="tcp" portid="3306"><state state="closed" reason="reset" reason_ttl="64"/><service name="mysql" method="table" conf="3"/></port>
+</ports>
+<times srtt="329" rttvar="2077" to="100000"/>
+</host>
+<runstats><finished time="1770907688" timestr="Thu Feb 12 09:48:08 2026" summary="Nmap done at Thu Feb 12 09:48:08 2026; 1 IP address (1 host up) scanned in 6.96 seconds" elapsed="6.96" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

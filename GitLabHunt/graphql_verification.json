@@ -1,0 +1,13 @@
+{
+  "introspection_enabled": true,
+  "data_leaks": [
+    "Current User",
+    "Projects",
+    "Groups"
+  ],
+  "sensitive_leaks": [
+    "{ currentUser { authoredMergeRequests { nodes { title } } } }",
+    "{ namespace(fullPath: \"gitlab-org\") { name description } }"
+  ],
+  "verdict": "EXPLOITABLE"
+}

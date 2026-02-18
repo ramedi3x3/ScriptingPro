@@ -1,0 +1,16 @@
+# Nmap 7.95 scan initiated Thu Feb 12 09:48:20 2026 as: nmap -Pn -sS -p 80,443,22,21,25,3306,3389,8080 -oX results\\20260212_094743_no_ping.xml -oN results\\20260212_094743_no_ping.txt 192.168.2.1
+Nmap scan report for 192.168.2.1
+Host is up (0.00049s latency).
+
+PORT     STATE  SERVICE
+21/tcp   closed ftp
+22/tcp   closed ssh
+25/tcp   closed smtp
+80/tcp   open   http
+443/tcp  closed https
+3306/tcp closed mysql
+3389/tcp closed ms-wbt-server
+8080/tcp open   http-proxy
+MAC Address: 8C:90:2D:88:3A:98 (Unknown)
+
+# Nmap done at Thu Feb 12 09:48:21 2026 -- 1 IP address (1 host up) scanned in 0.47 seconds

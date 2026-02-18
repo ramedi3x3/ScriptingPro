@@ -1,0 +1,18 @@
+# Nmap 7.95 scan initiated Thu Feb 12 09:47:50 2026 as: nmap -sA -Pn -p 21,22,25,80,443,445,3306,3389,8080,8443 -oX results\\20260212_094743_ack_scan.xml -oN results\\20260212_094743_ack_scan.txt 192.168.2.1
+Nmap scan report for 192.168.2.1
+Host is up (0.0010s latency).
+
+PORT     STATE      SERVICE
+21/tcp   unfiltered ftp
+22/tcp   unfiltered ssh
+25/tcp   unfiltered smtp
+80/tcp   unfiltered http
+443/tcp  unfiltered https
+445/tcp  unfiltered microsoft-ds
+3306/tcp unfiltered mysql
+3389/tcp unfiltered ms-wbt-server
+8080/tcp unfiltered http-proxy
+8443/tcp unfiltered https-alt
+MAC Address: 8C:90:2D:88:3A:98 (Unknown)
+
+# Nmap done at Thu Feb 12 09:47:50 2026 -- 1 IP address (1 host up) scanned in 0.44 seconds

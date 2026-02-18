@@ -1,0 +1,12 @@
+# Nmap 7.95 scan initiated Thu Feb 12 09:48:13 2026 as: nmap -f -Pn -p 80,443,22,8080 -oX results\\20260212_094743_fragmentation.xml -oN results\\20260212_094743_fragmentation.txt 192.168.2.1
+Nmap scan report for 192.168.2.1
+Host is up (0.00041s latency).
+
+PORT     STATE  SERVICE
+22/tcp   closed ssh
+80/tcp   open   http
+443/tcp  closed https
+8080/tcp open   http-proxy
+MAC Address: 8C:90:2D:88:3A:98 (Unknown)
+
+# Nmap done at Thu Feb 12 09:48:13 2026 -- 1 IP address (1 host up) scanned in 0.47 seconds

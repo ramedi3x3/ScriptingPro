@@ -1,0 +1,24 @@
+programa: "Valve Software Bug Bounty"
+plataforma: "HackerOne"
+fecha_inicio: "2026-01-10"
+url_programa: "https://hackerone.com/valve"
+
+en_alcance:
+  dominios:
+    - "*.steampowered.com"
+    - "*.steamcommunity.com"
+    - "*.valvesoftware.com"
+    - "*.dota2.com"
+    - "*.underlords.com"
+    - "*.counter-strike.net"
+
+fuera_alcance:
+  dominios: []
+  vulnerabilidades_excluidas:
+    - "Clickjacking sin impacto"
+    - "SPF/DMARC/DKIM issues"
+
+reglas:
+  rate_limit: 10
+  evitar_dos: true
+  reportar_duplicados: false

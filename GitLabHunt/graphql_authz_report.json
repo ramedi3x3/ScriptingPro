@@ -1,0 +1,134 @@
+{
+  "test_type": "GraphQL Authorization",
+  "total_findings": 10,
+  "findings": [
+    {
+      "type": "IDOR via GraphQL",
+      "field": "webUrl",
+      "victim": "gitlab-bot",
+      "data": "https://gitlab.com/gitlab-bot",
+      "severity": "LOW"
+    },
+    {
+      "type": "IDOR via GraphQL",
+      "field": "state",
+      "victim": "gitlab-bot",
+      "data": "active",
+      "severity": "LOW"
+    },
+    {
+      "type": "IDOR via GraphQL",
+      "field": "groupMemberships { nodes { group { name } } }",
+      "victim": "gitlab-bot",
+      "data": {
+        "nodes": [
+          {
+            "group": {
+              "name": "Community Members"
+            }
+          },
+          {
+            "group": {
+              "name": "GitLab Pipeline Maintainers"
+            }
+          },
+          {
+            "group": {
+              "name": "GitLab Chef Cookbooks"
+            }
+          },
+          {
+            "group": {
+              "name": "Manage Stage"
+            }
+          },
+          {
+            "group": {
+              "name": "promote-member-in-subgroup"
+            }
+          },
+          {
+            "group": {
+              "name": "GitLab Services"
+            }
+          },
+          {
+            "group": {
+              "name": "GitLab team retrospectives"
+            }
+          },
+          {
+            "group": {
+              "name": "GitLab.com"
+            }
+          },
+          {
+            "group": {
+              "name": "GitLab.org"
+            }
+          }
+        ]
+      },
+      "severity": "LOW"
+    },
+    {
+      "type": "IDOR via GraphQL",
+      "field": "authoredMergeRequests { count }",
+      "victim": "gitlab-bot",
+      "data": {
+        "count": 29137
+      },
+      "severity": "LOW"
+    },
+    {
+      "type": "IDOR via GraphQL",
+      "field": "assignedMergeRequests { count }",
+      "victim": "gitlab-bot",
+      "data": {
+        "count": 18189
+      },
+      "severity": "LOW"
+    },
+    {
+      "type": "IDOR via GraphQL",
+      "field": "webUrl",
+      "victim": "root",
+      "data": "https://gitlab.com/root",
+      "severity": "LOW"
+    },
+    {
+      "type": "IDOR via GraphQL",
+      "field": "state",
+      "victim": "root",
+      "data": "active",
+      "severity": "LOW"
+    },
+    {
+      "type": "IDOR via GraphQL",
+      "field": "groupMemberships { nodes { group { name } } }",
+      "victim": "root",
+      "data": {
+        "nodes": []
+      },
+      "severity": "LOW"
+    },
+    {
+      "type": "IDOR via GraphQL",
+      "field": "authoredMergeRequests { count }",
+      "victim": "root",
+      "data": {
+        "count": 0
+      },
+      "severity": "LOW"
+    },
+    {
+      "type": "IDOR via GraphQL",
+      "field": "assignedMergeRequests { count }",
+      "victim": "root",
+      "data": {
+        "count": 0
+      },
+      "severity": "LOW"
+    }
+  ]
+}

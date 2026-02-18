@@ -1,0 +1,10 @@
+# Nmap 7.95 scan initiated Thu Feb 12 09:48:18 2026 as: nmap --randomize-hosts -Pn -p 80,443 -oX results\\20260212_094743_random_hosts.xml -oN results\\20260212_094743_random_hosts.txt 192.168.2.1
+Nmap scan report for 192.168.2.1
+Host is up (0.00076s latency).
+
+PORT    STATE  SERVICE
+80/tcp  open   http
+443/tcp closed https
+MAC Address: 8C:90:2D:88:3A:98 (Unknown)
+
+# Nmap done at Thu Feb 12 09:48:18 2026 -- 1 IP address (1 host up) scanned in 0.44 seconds

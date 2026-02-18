@@ -1,0 +1,22 @@
+{
+  "test_type": "CI/CD Injection",
+  "project_id": "79481552",
+  "total_findings": 3,
+  "findings": [
+    {
+      "type": "CI/CD Env Exfiltration",
+      "severity": "MEDIUM",
+      "payload": "env | grep ^CI_"
+    },
+    {
+      "type": "CI/CD Command Injection Risk",
+      "severity": "HIGH",
+      "note": "If commit messages are evaluated, RCE possible"
+    },
+    {
+      "type": "Outbound Network Access",
+      "severity": "MEDIUM",
+      "note": "Runners can make HTTP requests"
+    }
+  ]
+}

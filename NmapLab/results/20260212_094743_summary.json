@@ -1,0 +1,90 @@
+{
+  "Baseline": {
+    "technique": "baseline",
+    "success": true,
+    "elapsed": 0.5424637794494629,
+    "xml_file": "results\\20260212_094743_baseline.xml",
+    "text_file": "results\\20260212_094743_baseline.txt",
+    "command": "nmap -Pn -p 21,22,80,443,3306,8080 -oX results\\20260212_094743_baseline.xml -oN results\\20260212_094743_baseline.txt 192.168.2.1"
+  },
+  "MAC Spoofing": {
+    "technique": "mac_spoofing",
+    "success": true,
+    "elapsed": 1.9893007278442383,
+    "xml_file": "results\\20260212_094743_mac_spoofing.xml",
+    "text_file": "results\\20260212_094743_mac_spoofing.txt",
+    "command": "nmap --spoof-mac HP -Pn -p 80,443,22,21 -oX results\\20260212_094743_mac_spoofing.xml -oN results\\20260212_094743_mac_spoofing.txt 192.168.2.1"
+  },
+  "ACK Firewall Mapping": {
+    "technique": "ack_scan",
+    "success": true,
+    "elapsed": 0.48792600631713867,
+    "xml_file": "results\\20260212_094743_ack_scan.xml",
+    "text_file": "results\\20260212_094743_ack_scan.txt",
+    "command": "nmap -sA -Pn -p 21,22,25,80,443,445,3306,3389,8080,8443 -oX results\\20260212_094743_ack_scan.xml -oN results\\20260212_094743_ack_scan.txt 192.168.2.1"
+  },
+  "Decoy Mode": {
+    "technique": "decoy_scan",
+    "success": true,
+    "elapsed": 7.005654811859131,
+    "xml_file": "results\\20260212_094743_decoy_scan.xml",
+    "text_file": "results\\20260212_094743_decoy_scan.txt",
+    "command": "nmap -D RND:5 -Pn -p 80,443,22,21,8080 -oX results\\20260212_094743_decoy_scan.xml -oN results\\20260212_094743_decoy_scan.txt 192.168.2.1"
+  },
+  "Source Port 53": {
+    "technique": "source_port_53",
+    "success": true,
+    "elapsed": 7.011637210845947,
+    "xml_file": "results\\20260212_094743_source_port_53.xml",
+    "text_file": "results\\20260212_094743_source_port_53.txt",
+    "command": "nmap --source-port 53 -Pn -p 80,443,22,3306 -oX results\\20260212_094743_source_port_53.xml -oN results\\20260212_094743_source_port_53.txt 192.168.2.1"
+  },
+  "Source Port 88": {
+    "technique": "source_port_88",
+    "success": true,
+    "elapsed": 0.4918196201324463,
+    "xml_file": "results\\20260212_094743_source_port_88.xml",
+    "text_file": "results\\20260212_094743_source_port_88.txt",
+    "command": "nmap --source-port 88 -Pn -p 80,443,445,3389 -oX results\\20260212_094743_source_port_88.xml -oN results\\20260212_094743_source_port_88.txt 192.168.2.1"
+  },
+  "Fragmentation": {
+    "technique": "fragmentation",
+    "success": true,
+    "elapsed": 0.519442081451416,
+    "xml_file": "results\\20260212_094743_fragmentation.xml",
+    "text_file": "results\\20260212_094743_fragmentation.txt",
+    "command": "nmap -f -Pn -p 80,443,22,8080 -oX results\\20260212_094743_fragmentation.xml -oN results\\20260212_094743_fragmentation.txt 192.168.2.1"
+  },
+  "Random Data Length": {
+    "technique": "data_length",
+    "success": true,
+    "elapsed": 0.4840664863586426,
+    "xml_file": "results\\20260212_094743_data_length.xml",
+    "text_file": "results\\20260212_094743_data_length.txt",
+    "command": "nmap --data-length 31 -Pn -p 80,443,22 -oX results\\20260212_094743_data_length.xml -oN results\\20260212_094743_data_length.txt 192.168.2.1"
+  },
+  "Randomize Hosts": {
+    "technique": "random_hosts",
+    "success": true,
+    "elapsed": 0.4849233627319336,
+    "xml_file": "results\\20260212_094743_random_hosts.xml",
+    "text_file": "results\\20260212_094743_random_hosts.txt",
+    "command": "nmap --randomize-hosts -Pn -p 80,443 -oX results\\20260212_094743_random_hosts.xml -oN results\\20260212_094743_random_hosts.txt 192.168.2.1"
+  },
+  "No Ping": {
+    "technique": "no_ping",
+    "success": true,
+    "elapsed": 0.506439208984375,
+    "xml_file": "results\\20260212_094743_no_ping.xml",
+    "text_file": "results\\20260212_094743_no_ping.txt",
+    "command": "nmap -Pn -sS -p 80,443,22,21,25,3306,3389,8080 -oX results\\20260212_094743_no_ping.xml -oN results\\20260212_094743_no_ping.txt 192.168.2.1"
+  },
+  "Combined Stealth": {
+    "technique": "combined_stealth",
+    "success": true,
+    "elapsed": 4.664000988006592,
+    "xml_file": "results\\20260212_094743_combined_stealth.xml",
+    "text_file": "results\\20260212_094743_combined_stealth.txt",
+    "command": "nmap -sS -Pn -D RND:3 --source-port 53 -f --data-length 25 --randomize-hosts -T2 -p 80,443,22,8080 -oX results\\20260212_094743_combined_stealth.xml -oN results\\20260212_094743_combined_stealth.txt 192.168.2.1"
+  }
+}

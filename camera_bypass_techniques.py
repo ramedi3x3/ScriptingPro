@@ -1,0 +1,67 @@
+"""
+🎯 CÁMARAS WEB - TÉCNICAS AVANZADAS DE BYPASS
+Métodos modernos sin brute force
+"""
+
+print("="*70)
+print("🎯 TÉCNICAS AVANZADAS PARA BYPASS DE CÁMARAS WEB")
+print("="*70)
+print()
+
+print("[1] AUTHENTICATION BYPASS DIRECTO")
+print("-"*70)
+print("Muchas cámaras tienen URLs sin autenticación:")
+print("  - /anony/mjpg.cgi - Stream MJPEG sin auth")
+print("  - /image/jpeg.cgi - Snapshot sin auth")
+print("  - /GetData.cgi - Datos config sin auth")
+print()
+
+print("[2] EXPLOITS CONOCIDOS")
+print("-"*70)
+print("TrendNet historial de vulnerabilidades:")
+print("  - CVE-2012-1004: Info disclosure")
+print("  - CVE-2013-3304: Auth bypass")
+print("  - Backdoor accounts: guest/guest, admin/")
+print()
+
+print("[3] RTSP STREAMS")
+print("-"*70)
+print("Muchas cámaras exponen RTSP sin HTTP auth:")
+print("  - rtsp://IP:554/mpeg4")
+print("  - rtsp://IP:554/live/ch0")
+print("  - Usar VLC para abrir stream")
+print()
+
+print("[4] DEFAULT CREDENTIALS INTELIGENTE")
+print("-"*70)
+print("En vez de rockyou, usar defaults específicos:")
+print("  TrendNet: admin/(vacío), admin/admin")
+print("  - Probar solo 5-10 combinaciones más probables")
+print()
+
+print("[5] CGI EXPLOITATION")
+print()-"*70)
+print("Endpoints CGI suelen tener vulnerabilities:")
+print("  - /cgi-bin/admin/preset.cgi?direction=1")
+print("  - /cgi-bin/admin/getparam.cgi")
+print("  - Parameter tampering en CGI scripts")
+print()
+
+print("[6] FIRMWARE ANALYSIS")
+print("-"*70)
+print("Si se puede descargar firmware:")
+print("  - Extraer hardcoded credentials")
+print("  - Buscar backdoor accounts")
+print("  - Reverse engineer auth mechanism")
+print()
+
+print("="*70)
+print("💡 MEJOR ENFOQUE:")
+print("="*70)
+print("1. Probar URLs sin auth (2 mins)")
+print("2. Defaults específicos del modelo (1 min)")
+print("3. Exploits públicos si existen (5 mins)")
+print("4. Brute force solo como último recurso")
+print()
+print("⚡ Tiempo total: ~10 minutos vs horas de brute force")
+print("="*70)

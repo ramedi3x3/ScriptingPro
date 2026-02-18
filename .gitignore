@@ -1,0 +1,69 @@
+# Archivos con credenciales o tokens
+tusipe_creds.json
+GitLabHunt/credentials.txt
+configuracion/ajustes.yaml
+
+# Wordlists con passwords
+wordlists/
+banco_plata_s3_wordlist.txt
+
+# Archivos de resultados con datos sensibles
+*.log
+*.png
+salida/
+
+# JSON de resultados de scans (pueden contener datos de targets)
+lazada_recon_*.json
+lazada_xss_findings_*.json
+lazada_idor_findings_*.json
+lazada_logic_findings_*.json
+lazada_sqli_findings_*.json
+lazada_deep_recon_*.json
+lazada_auth_bypass_*.json
+lazada_api_fuzz_*.json
+lazada_master_scan_summary_*.json
+
+# Otros archivos sensibles
+bug_report_*.json
+bounty_programs_*.json
+shopify_targets_*.json
+auto_selected_programs.json
+programs_detailed.json
+privy_findings.json
+privy_monitored_findings.json
+privy_status.json
+neon_0day_findings.json
+syfe_public_findings.json
+doordash_advanced_findings.json
+shodan_cameras_found.json
+shodan_lab_findings.json
+shodan_lab_results.json
+anduril_recon_results.json
+anduril_vulns.json
+anduril_ports.json
+
+# Targets files
+*_targets.txt
+notion_targets.txt
+glassdoor_targets.txt
+uber_targets.txt
+steam_targets*.txt
+steam_real_params.txt
+syfe_api*.txt
+syfe_config*.txt
+syfe_graphql.txt
+syfe_composer*.txt
+syfe_package*.txt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,6 @@
+{
+  "target": "gitlab.com",
+  "test_type": "IDOR",
+  "accessible_projects": [],
+  "findings": []
+}

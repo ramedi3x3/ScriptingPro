@@ -1,0 +1,45 @@
+{
+    "program": "Shopify Bug Bounty",
+    "platform": "HackerOne",
+    "url": "https://hackerone.com/shopify",
+    "in_scope": {
+        "shopify_core": [
+            "your-store.myshopify.com",
+            "*.myshopify.com",
+            "accounts.shopify.com",
+            "admin.shopify.com",
+            "shop.app",
+            "server.shop.app",
+            "partners.shopify.com",
+            "*.shopifycs.com"
+        ],
+        "all_shopify_apps": true,
+        "note": "All applications developed by Shopify are in scope"
+    },
+    "out_of_scope": [
+        "Third-party Shopify apps (report to developer first)",
+        "Live merchant stores (strictly prohibited)"
+    ],
+    "testing_requirements": {
+        "email_required": "@wearehackerone.com",
+        "accounts": "Create your own test accounts only",
+        "prohibition": "Never test against live merchant stores"
+    },
+    "priority_targets": {
+        "critical": [
+            "Payment processing (checkout, pricing)",
+            "IDOR in orders/invoices/customer data",
+            "Admin panel authentication"
+        ],
+        "high": [
+            "GraphQL authorization issues",
+            "SSRF in import/export",
+            "Liquid template injection (RCE in themes)"
+        ],
+        "medium": [
+            "XSS in apps/themes marketplace",
+            "Race conditions (inventory, orders)",
+            "Price manipulation via API"
+        ]
+    }
+}

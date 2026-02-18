@@ -1,0 +1,12 @@
+{
+  "frontend": {},
+  "backend": {},
+  "infrastructure": {
+    "ssl_issuer": "Amazon",
+    "ssl_subject": "www.anduril.com",
+    "ip": "143.204.23.35",
+    "reverse_dns": "server-143-204-23-35.bog50.r.cloudfront.net"
+  },
+  "cloud": {},
+  "security": {}
+}

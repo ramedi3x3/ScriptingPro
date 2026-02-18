@@ -1,0 +1,13 @@
+# Nmap 7.95 scan initiated Thu Feb 12 09:47:52 2026 as: nmap -D RND:5 -Pn -p 80,443,22,21,8080 -oX results\\20260212_094743_decoy_scan.xml -oN results\\20260212_094743_decoy_scan.txt 192.168.2.1
+Nmap scan report for 192.168.2.1
+Host is up (0.0020s latency).
+
+PORT     STATE  SERVICE
+21/tcp   closed ftp
+22/tcp   closed ssh
+80/tcp   open   http
+443/tcp  closed https
+8080/tcp open   http-proxy
+MAC Address: 8C:90:2D:88:3A:98 (Unknown)
+
+# Nmap done at Thu Feb 12 09:47:59 2026 -- 1 IP address (1 host up) scanned in 6.96 seconds

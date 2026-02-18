@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///C:/Program Files (x86)/Nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.95 scan initiated Thu Feb 12 09:48:20 2026 as: nmap -Pn -sS -p 80,443,22,21,25,3306,3389,8080 -oX results\\20260212_094743_no_ping.xml -oN results\\20260212_094743_no_ping.txt 192.168.2.1 -->
+<nmaprun scanner="nmap" args="nmap -Pn -sS -p 80,443,22,21,25,3306,3389,8080 -oX results\\20260212_094743_no_ping.xml -oN results\\20260212_094743_no_ping.txt 192.168.2.1" start="1770907700" startstr="Thu Feb 12 09:48:20 2026" version="7.95" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="8" services="21-22,25,80,443,3306,3389,8080"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.2.1" addrtype="ipv4"/>
+<address addr="8C:90:2D:88:3A:98" addrtype="mac"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1770907701" endtime="1770907701"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.2.1" addrtype="ipv4"/>
+<address addr="8C:90:2D:88:3A:98" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="21"><state state="closed" reason="reset" reason_ttl="64"/><service name="ftp" method="table" conf="3"/></port>
+<port protocol="tcp" portid="22"><state state="closed" reason="reset" reason_ttl="64"/><service name="ssh" method="table" conf="3"/></port>
+<port protocol="tcp" portid="25"><state state="closed" reason="reset" reason_ttl="64"/><service name="smtp" method="table" conf="3"/></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" method="table" conf="3"/></port>
+<port protocol="tcp" portid="443"><state state="closed" reason="reset" reason_ttl="64"/><service name="https" method="table" conf="3"/></port>
+<port protocol="tcp" portid="3306"><state state="closed" reason="reset" reason_ttl="64"/><service name="mysql" method="table" conf="3"/></port>
+<port protocol="tcp" portid="3389"><state state="closed" reason="reset" reason_ttl="64"/><service name="ms-wbt-server" method="table" conf="3"/></port>
+<port protocol="tcp" portid="8080"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http-proxy" method="table" conf="3"/></port>
+</ports>
+<times srtt="485" rttvar="1051" to="100000"/>
+</host>
+<runstats><finished time="1770907701" timestr="Thu Feb 12 09:48:21 2026" summary="Nmap done at Thu Feb 12 09:48:21 2026; 1 IP address (1 host up) scanned in 0.47 seconds" elapsed="0.47" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

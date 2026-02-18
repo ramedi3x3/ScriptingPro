@@ -1,0 +1,5 @@
+{
+  "test_type": "SSRF",
+  "auth_used": true,
+  "findings": []
+}

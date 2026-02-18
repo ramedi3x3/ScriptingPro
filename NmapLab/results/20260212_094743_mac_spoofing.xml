@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///C:/Program Files (x86)/Nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.95 scan initiated Thu Feb 12 09:47:46 2026 as: nmap -&#45;spoof-mac HP -Pn -p 80,443,22,21 -oX results\\20260212_094743_mac_spoofing.xml -oN results\\20260212_094743_mac_spoofing.txt 192.168.2.1 -->
+<nmaprun scanner="nmap" args="nmap -&#45;spoof-mac HP -Pn -p 80,443,22,21 -oX results\\20260212_094743_mac_spoofing.xml -oN results\\20260212_094743_mac_spoofing.txt 192.168.2.1" start="1770907666" startstr="Thu Feb 12 09:47:46 2026" version="7.95" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="4" services="21-22,80,443"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<runstats><finished time="1770907668" timestr="Thu Feb 12 09:47:48 2026" summary="Nmap done at Thu Feb 12 09:47:48 2026; 1 IP address (0 hosts up) scanned in 1.95 seconds" elapsed="1.95" exit="success"/><hosts up="0" down="1" total="1"/>
+</runstats>
+</nmaprun>
